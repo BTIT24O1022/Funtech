@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0da6f2",
+              "background-light": "#f5f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<title>FunTech Club</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-slate-200/50 dark:border-slate-800/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-10 py-3">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">FunTech Club</h2>
+</div>
+<div class="flex flex-1 items-center justify-end gap-6">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#activities">Activities</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#join">Join Us</a>
+</nav>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors">
+<span class="truncate">Join Us</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 flex-col">
+<section class="w-full">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[520px] flex-col items-center justify-center gap-8 rounded-xl bg-cover bg-center p-6 text-center" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWwzbHVD6Vyc1OuipgHSma48udOSmYhLc_MOedYgeB6_5fxr5jwNlNrrCsr6g3BPol5dnrsSI4i1HktcUSF6sPXoa1y6nh7NZsi1s3SJFv6AP6Xw1CcVMDWbSBooXq1yVzV21Ks38OYETfkkDVki0ZneVY77f32pshiSrKiIuMqC3cXYDWd_kP-N-eNjJeD6t-6cv0uyDzHUba8lrSDi3UaXXOqOP6wp89C4gzns34QAhtHiw3Cidr3-4X__yYWQq_uEnMXicoucJ0");'>
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-white text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">Innovate. Collaborate. Create.</h1>
+<p class="text-white/80 text-lg leading-8">Join FunTech Club and be part of a community that fosters innovation, teamwork, and creativity in technology.</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold shadow-lg hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-transform active:scale-95">
+<span class="truncate">Join Us</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-16 sm:py-24" id="about">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">About FunTech Club</h2>
+<p class="mt-6 max-w-2xl mx-auto text-lg leading-8 text-slate-600 dark:text-slate-400">FunTech Club is a vibrant community of students passionate about technology. We provide a platform for members to explore their interests, collaborate on projects, and develop innovative solutions to real-world problems. Our club emphasizes hands-on learning, teamwork, and creative thinking, preparing students for future success in the tech industry.</p>
+</div>
+</section>
+<section class="w-full bg-slate-100 dark:bg-slate-900/50 py-16 sm:py-24" id="activities">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Our Activities</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg leading-8 text-slate-600 dark:text-slate-400">From competitive hackathons to insightful workshops, we offer a range of activities.</p>
+</div>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-4 rounded-lg overflow-hidden bg-background-light dark:bg-background-dark shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDs-1XIseaPxfBLmxduW-qEWU3v1diNyKDtx5soAZL9uec8xdfI2U6SHQ91uL5OMe7nb3-8Rjf04PzHCuPjD1zuG48P4ixZCnqv7eKsZi1yiQY2T6tzVQvlRzCbutUJf0NtDZukIFTPDzNVAqZ_-BGwcHwRghIMTjMzXBnArfxfSCrAbRObGUJGITusTdL1zi4UOZ2IAVZbss3XT-0qGFIJSnk6cH0wWkn_jtcngoCADnPhjLF8DknTDlhXwFo57BNSFG_uJkR6U1zX");'></div>
+<div class="p-6 pt-2">
+<h3 class="text-lg font-bold">Hackathons</h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Participate in exciting hackathons and develop innovative solutions.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg overflow-hidden bg-background-light dark:bg-background-dark shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwDrTX4NNeNLqeuwTx8eQuDD80Texekn7d_s4HzDbnQGR550b3Q_j1n3Pw_gd4F-odKWO3QCM6qvrU0h7z8SDc_VAPrs4s0RUd7FcY0thY3ZRPIDMwvq3GnwibrqbSu5lbOoZ4FW-tm6LE3Cislh_jnqOOnTXYSaohFeikJMLAJWntOuiGLs9znMac5HHMGm4LUorNkArvwSys6PjxzzB0qj9j8uHpMKAnDGUKlkP53E0hqUd8RsmPgrQob-_E01NTNu__ptBh8yIc");'></div>
+<div class="p-6 pt-2">
+<h3 class="text-lg font-bold">Project Showcases</h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Showcase your projects and gain valuable feedback from peers and experts.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg overflow-hidden bg-background-light dark:bg-background-dark shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtZ9_o4rbF47Mhf1dLWFFAuU3WXcT314_9FVXQ4dcGYI1varP7yuPptxRwy4KXsg8162q0n4gbqIXXbIcD9Q2mGnTCwXsob4WEsuS1-0xHy2SuSGxP8BeW6-bsyEwmQA40i7mqxwHuk12qvvHW8h7EZjeTE2kL6TCcph92mbAX_SvwBTrbu05JoxBmcNsywukwG4vtLZOSmDk6i-U8T6pAll5UhQM6-aFGwle6heXuutQXBkPQbLIN3hwlhOHbDEGfyqcV9MixVpGI");'></div>
+<div class="p-6 pt-2">
+<h3 class="text-lg font-bold">Workshops</h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Attend workshops and learn new skills from industry professionals.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full py-16 sm:py-24" id="join">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Ready to Join?</h2>
+<p class="mt-6 max-w-2xl mx-auto text-lg leading-8 text-slate-600 dark:text-slate-400">Become a member of FunTech Club and gain access to exclusive events, resources, and opportunities. Connect with like-minded peers, collaborate on exciting projects, and enhance your skills in a supportive and creative environment.</p>
+<div class="mt-10 flex justify-center">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold shadow-lg hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-transform active:scale-95">
+<span class="truncate">Become a Member</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-100 dark:bg-slate-900/50">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<p class="text-sm font-medium">© 2024 FunTech Club. All rights reserved.</p>
+</div>
+<div class="flex items-center gap-4">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

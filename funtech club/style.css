@@ -1,0 +1,61 @@
+/* 🌈 Custom Tailwind Colors and Font */
+body {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Hero background */
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.5)),
+              url('https://lh3.googleusercontent.com/aida-public/AB6AXuDWwzbHVD6Vyc1OuipgHSma48udOSmYhLc_MOedYgeB6_5fxr5jwNlNrrCsr6g3BPol5dnrsSI4i1HktcUSF6sPXoa1y6nh7NZsi1s3SJFv6AP6Xw1CcVMDWbSBooXq1yVzV21Ks38OYETfkkDVki0ZneVY77f32pshiSrKiIuMqC3cXYDWd_kP-N-eNjJeD6t-6cv0uyDzHUba8lrSDi3UaXXOqOP6wp89C4gzns34QAhtHiw3Cidr3-4X__yYWQq_uEnMXicoucJ0');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Button Styling */
+.join-btn {
+  /* display: flex;
+  align-items: center; */
+  justify-content: center;
+  height: 3rem;
+  padding: 0 1.5rem;
+  border-radius: 0.75rem;
+  background-color: #0da6f2;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.2s ease;
+}
+
+.join-btn:hover {
+  background-color: #0b95d9;
+}
+
+.join-btn:active {
+  transform: scale(0.95);
+}
+
+/* Activity Cards */
+.activity-card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: var(--background-light, #f5f7f8);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.activity-img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Footer Links */
+.footer-link {
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #0da6f2;
+}
